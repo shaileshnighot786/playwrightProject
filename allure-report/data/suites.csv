@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3228","Valid Login Test","chromium","2026-05-12","failed","2026-05-12","","loginParam.spec.ts","",""
+"","31898","SampleScreenshot Test","chromium","2026-05-12","broken","2026-05-12","DemoBlazeLogin Assignment","screenshot.spec.ts","",""
+"","18225","Geolocation Test","chromium","2026-05-12","passed","2026-05-12","DemoBlazeLogin Assignment","screenshot.spec.ts","",""
+"","1838","Visual Test","chromium","2026-05-12","passed","2026-05-12","","sampleVisual.spec.ts","",""
