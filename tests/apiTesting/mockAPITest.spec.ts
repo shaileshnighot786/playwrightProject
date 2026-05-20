@@ -46,6 +46,7 @@ test.describe('API Mocking Testing',()=>{
         })
         await page.goto('https://conduit-realworld-example-app.fly.dev/')
         await page.waitForTimeout(3000)
+        await page.waitForTimeout(3000)
         await expect(page.getByRole('button', {
             name: 'playwrightMockAPI'
         })).toBeVisible()
